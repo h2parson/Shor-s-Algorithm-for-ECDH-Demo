@@ -54,7 +54,7 @@ for p in Primes():
 
 if found:
     pt_order = pt.order()
-    k = randint(3, pt_order - 1)
+    k = randint(2, pt_order - 1)
     public_point = k * pt
 
     print(f"Prime:       p = {p}")
@@ -69,14 +69,13 @@ else:
 
 
 '''
-A nice small example:
-Prime:       p = 3
-Curve:       y^2 = x^3 + 1x + 0  over GF(3)
-Curve order: 4
+Prime:       p = 5
+Curve:       y^2 = x^3 + 4x + 2  over GF(5)
+Curve order: 3
 
-Base point:        (2 : 2 : 1)
-Base point order:  4
+Base point:        (3 : 1 : 1)
+Base point order:  3
 
-Private key (k):   3
-Public point (kG): (2 : 1 : 1)
+Private key (k):   2
+Public point (kG): (3 : 4 : 1)
 '''
